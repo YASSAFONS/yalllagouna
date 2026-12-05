@@ -1,0 +1,17 @@
+.yg-slides-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+  gap: 0;
+  padding-left: 0;
+}
+
+.yg-slide {
+  min-width: 100%;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
